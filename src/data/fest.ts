@@ -111,7 +111,7 @@ export const events: FestEvent[] = [
     name: "ChemQuest - Round 1",
     category: "Competition",
     time: "2nd Half",
-    date: "27th November",
+    date: "30th November",
     preFest: true,
     venue: "School Premises",
     description: "First round of ChemQuest",
@@ -129,7 +129,7 @@ Are you ready to challenge your Chemistry knowledge?
 - **Round 2:** PPT-Based Quiz for shortlisted participants
 
 ### Last Registration Date: 
-- ** 26th November **
+- ** 29th November **
 
 ### Prizes: 
 - Exciting prizes for winners 
@@ -557,13 +557,13 @@ export type Announcement = {
 
 export const announcements: Announcement[] = [
   {
-    title: "ChemQuest: Last Date - 26th November(10:00 PM)",
+    title: "ChemQuest: Last Date - 29th November(10:00 PM)",
     description:
-      "All the interested students are requested to register themself for ChemQuest till 26th November 10:00PM",
+      "All the interested students are requested to register themself for ChemQuest till 29th November 10:00PM",
     status: "open",
     category: "Registration",
-    eventName: "ChemQuest Round 1",
-    date: "2026-11-18",
+    eventName: "ChemQuest - Round 1",
+    date: "2026-11-25",
   },
   {
     title: "Chem-O-Present: Last Date - 28th November (10:00 PM)",
