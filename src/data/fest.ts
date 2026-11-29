@@ -295,6 +295,8 @@ Can you transform colours into a masterpiece?
 - Exciting prizes for winners 
 - **Certificate of Participation** to eligible participants
 
+** Note - You must carry your own rangoli colours
+
 Let your imagination flow, mix creativity with colours and turn the floor into a canvas!
     `,
   },
@@ -319,6 +321,11 @@ Who knew a little pebble could become a work of art?
 ### Competition Format:
 - Participants decorate and paint pebbles using their creativity
 - Designs will be judged on originality, creativity and presentation
+
+### Important
+- **You must carry your own colors and decoration items**
+- **Pebble will be given by us** 
+
 
 Pick up a pebble, unleash your creativity and turn something simple into something spectacular!
     `,
@@ -435,7 +442,7 @@ export type ScheduleDay = {
 export const schedule: ScheduleDay[] = [
   {
     day: "ChemQuest Round 1",
-    date: "20th November",
+    date: "30th November",
     slots: [],
   },
 ];
