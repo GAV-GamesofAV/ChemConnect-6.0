@@ -136,11 +136,13 @@ Are you ready to challenge your Chemistry knowledge?
 - **Certificate of Participation** to eligible participants
 
 Whether you are a Junior or a Senior, get ready to explore, learn and challenge yourself in the fascinating world of Chemistry!
+
+**Registrations Closed**
+
 `,
 
-    registrationInfo: "Register yourself for the quiz",
-    registrationUrl:
-      "https://docs.google.com/forms/d/e/1FAIpQLScGDIqxbwA1IZyK5vDYgOuwGTwknZjZiezPN59XWK85nWOBtQ/viewform?usp=dialog",
+    registrationInfo: "Registrations Closed!",
+
   },
   {
     name: "ChemQuest - Round 2",
