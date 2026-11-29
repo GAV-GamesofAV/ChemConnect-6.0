@@ -10,6 +10,7 @@ import { SiteFooter } from "@/components/fest/SiteFooter";
 import { BondDivider } from "@/components/fest/primitives";
 import type { FestEvent } from "@/data/fest";
 import { Highlights } from "@/components/fest/Highlights";
+import { Patronage } from "@/components/fest/Patronage";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -60,6 +61,8 @@ function Index() {
         {/* <BondDivider formula="H₂O" molecule="water" /> */}
         <Highlights />
         <BondDivider formula="CO₂" molecule="carbon-dioxide" />
+        <Patronage />
+        <BondDivider formula="C₆H₆" />
         <Contact />
         <BondDivider formula="C₂H₅OH" molecule="ethanol" />
       </main>

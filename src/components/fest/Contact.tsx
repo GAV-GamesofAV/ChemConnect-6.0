@@ -378,6 +378,9 @@ export function Contact() {
         />
         <div className="grid gap-5 md:grid-cols-2">
           <Reveal>
+            <LeaderCard person={contacts.inCharge} />
+          </Reveal>
+          <Reveal>
             <LeaderCard person={contacts.president} />
           </Reveal>
           <Reveal delay={100}>

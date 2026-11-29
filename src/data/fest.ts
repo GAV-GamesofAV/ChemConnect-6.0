@@ -466,7 +466,14 @@ export type Person = {
 };
 
 export const contacts = {
-  clubEmail: "",
+  clubEmail: "chemistrecreate.karolbagh@gmail.com",
+
+  inCharge: {
+    name: "Mohd. Shahwez Siddiqui",
+    role: "Chemistry Club In-charge",
+    email: "mohdshahwezsiddiqui@gmail.com",
+    phone: "",
+  } as Person,
 
   president: {
     name: "Kriti",
