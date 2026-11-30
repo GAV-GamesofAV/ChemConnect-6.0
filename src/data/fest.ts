@@ -142,7 +142,6 @@ Whether you are a Junior or a Senior, get ready to explore, learn and challenge 
 `,
 
     registrationInfo: "Registrations Closed!",
-
   },
   {
     name: "ChemQuest - Round 2",
@@ -408,6 +407,9 @@ Can you keep up with the music and your Chemistry knowledge?
 
 Get ready to dance, think fast and put your Chemistry skills to the test! Let the music play and the competition begin!
     `,
+    registrationInfo: "Click here to register",
+    registrationUrl:
+      "https://docs.google.com/forms/d/e/1FAIpQLSccR92GqsH4RsWChhYLoKZzbLPreFT-gBG8e977OsajBa_xnQ/viewform?usp=dialog",
   },
   {
     name: "Demonstrations",
