@@ -25,6 +25,7 @@ import ritikImg from "@/assets/member images/ritik.jpeg";
 import gauravImg from "@/assets/member images/Gaurav.jpeg";
 import anamikaImg from "@/assets/member images/Anamika.jpeg";
 import aksharaImg from "@/assets/member images/Akshara.jpeg";
+import salonyImg from "@/assets/member images/Salonyy.jpeg";
 
 export const club = {
   name: "ChemistRecreate",
@@ -549,6 +550,7 @@ export const contacts = {
     { name: "Priyanshu Kumar", role: "Club Member", tier: "member", image: priyanshuImg },
     { name: "Naitik", role: "Club Member", tier: "member", image: naitikImg },
     { name: "Ritik Kumar", role: "Club Member", tier: "member", image: ritikImg },
+    { name: "Saloni", role: "Club Member", tier: "member", image: salonyImg },
   ] as Person[],
 };
 
