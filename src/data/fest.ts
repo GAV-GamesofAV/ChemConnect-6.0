@@ -479,24 +479,22 @@ export const contacts = {
     email: "mohdshahwezsiddiqui@gmail.com",
     phone: "",
   } as Person,
-
   president: {
-    name: "Kriti",
-    role: "Club President",
-    className: "Class XII",
-    tier: "leadership",
-    image: kritiImg,
-    email: "kritikrishnaaaa@gmail.com",
-    phone: "",
-  } as Person,
-
-  vicePresident: {
     name: "Gaurav",
-    role: "Club Vice President",
+    role: "Club President",
     className: "Class XI",
     tier: "leadership",
     image: gauravImg,
     email: "gauravsingh170110@gmail.com",
+    phone: "",
+  } as Person,
+  vicePresident: {
+    name: "Kriti",
+    role: "Club Vice President",
+    className: "Class XII",
+    tier: "leadership",
+    image: kritiImg,
+    email: "kritikrishnaaaa@gmail.com",
     phone: "",
   } as Person,
 
