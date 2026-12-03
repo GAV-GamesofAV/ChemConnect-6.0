@@ -1,5 +1,6 @@
 import { Landmark, GraduationCap } from "lucide-react";
 import { Reveal, SectionHeading } from "./primitives";
+import principalImg from "@/assets/Principal Image.jpeg";
 
 export function Patronage() {
   return (
@@ -20,9 +21,11 @@ export function Patronage() {
           {/* Principal */}
           <Reveal>
             <div className="flex h-full flex-col items-center justify-center rounded-2xl border border-border bg-card p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
-                <Landmark size={30} strokeWidth={1.5} />
-              </div>
+              <img
+                src={principalImg}
+                alt="Sanjay Kumar, Head of School and Principal"
+                className="mb-5 h-28 w-28 rounded-full border-4 border-border object-cover shadow-md"
+              />
 
               <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
                 Under the Patronage of
